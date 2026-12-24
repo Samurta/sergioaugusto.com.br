@@ -104,7 +104,7 @@ section.alterna{background:#fff}
   .inicio .retrato{max-width:18rem;order:-1}
   .inicio .resumo{font-size:1.1rem}
   .foto{max-width:20rem}
-  .menu{display:none} /* em celular a página é curta; a navegação é a rolagem */
+  .menu li:not(.fixo){display:none} /* em celular a página é curta; a navegação é a rolagem */
   .conteiner{padding:0 1.25rem}
   .texto-legal .ficha dl{grid-template-columns:1fr;gap:.15rem}
   .texto-legal .ficha dd{margin-bottom:.6rem}
